@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/ST221/she-keeps-sending-it-back/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 [![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/ST221/she-keeps-sending-it-back/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
-A dog reviews the person it lives with, after a run of disappointing breakfasts:
+A dog reviews the person it lives with, and has drawn its own conclusions:
 
-> Two stars. Denise has sent back the same pigeon four mornings running, so tonight I'm serving it in bed, because that's where she eats toast and she has never once sent back toast.
+> Four stars. Paul gave up on the deck in May, but he still collects every one of my poops in little green bags, so I know he's building something bigger.
 
 ## Run
 

@@ -1,19 +1,19 @@
 """Writes a dog's one-line review of its owner to entry.txt.
 
-The dog is the one serving breakfast. Sending a dish back is what the owner
-does wrong, and toast in bed is the evidence the dog reasons from.
+A dog has watched its owner pick up after it for years. From where the dog
+stands, nobody saves that much of anything without a plan for it.
 """
 
 import os
 from pathlib import Path
 
 MAX_CHARS = 199
-RATING = "Two stars."
+RATING = "Four stars."
 
 REVIEW = (
-    f"{RATING} Denise has sent back the same pigeon four mornings running, "
-    "so tonight I'm serving it in bed, because that's where she eats toast "
-    "and she has never once sent back toast."
+    f"{RATING} Paul gave up on the deck in May, "
+    "but he still collects every one of my poops in little green bags, "
+    "so I know he's building something bigger."
 )
 
 
