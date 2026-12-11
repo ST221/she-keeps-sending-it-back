@@ -1,7 +1,7 @@
 """Writes a dog's one-line review of its owner to entry.txt.
 
-A dog has watched its owner pick up after it for years. From where the dog
-stands, nobody saves that much of anything without a plan for it.
+A dog hears its favourite word all day long, said to everyone but the dog.
+From where the dog stands, only one explanation covers all those walks.
 """
 
 import os
@@ -11,9 +11,9 @@ MAX_CHARS = 199
 RATING = "Four stars."
 
 REVIEW = (
-    f"{RATING} Paul gave up on the deck in May, "
-    "but he still collects every one of my poops in little green bags, "
-    "so I know he's building something bigger."
+    f"{RATING} Ines says \"walk\" to the neighbor, \"walk\" on the phone, "
+    "\"walk\" to her plants, and we go on maybe one, "
+    "so either she's a liar or there's a second dog I haven't met."
 )
 
 
