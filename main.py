@@ -1,7 +1,7 @@
 """Writes a dog's one-line review of its owner to entry.txt.
 
-The owner comes home smelling of other dogs and acts as if nothing happened.
-The dog reviews the home the way a suspicious partner would.
+At night the owner stands at the open fridge. To a dog, anyone standing
+still at a door is waiting to be let out, so the dog keeps them company.
 """
 
 import os
@@ -11,9 +11,9 @@ MAX_CHARS = 199
 RATING = "Four stars."
 
 REVIEW = (
-    f"{RATING} Ines comes home smelling of two other dogs and a cat, says \"it's nothing,\" "
-    "and still expects me to sleep on her feet like we're fine. "
-    "Will stay, but we need to talk."
+    f"{RATING} Every night at 1 a.m. Omar stands at the fridge door, holding it open, "
+    "waiting to be let out. Nobody ever comes, so I wait with Omar until we both give up. "
+    "Would wait again."
 )
 
 
