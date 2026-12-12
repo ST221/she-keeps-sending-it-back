@@ -1,7 +1,7 @@
 """Writes a dog's one-line review of its owner to entry.txt.
 
-A dog hears its favourite word all day long, said to everyone but the dog.
-From where the dog stands, only one explanation covers all those walks.
+The owner comes home smelling of other dogs and acts as if nothing happened.
+The dog reviews the home the way a suspicious partner would.
 """
 
 import os
@@ -11,9 +11,9 @@ MAX_CHARS = 199
 RATING = "Four stars."
 
 REVIEW = (
-    f"{RATING} Ines says \"walk\" to the neighbor, \"walk\" on the phone, "
-    "\"walk\" to her plants, and we go on maybe one, "
-    "so either she's a liar or there's a second dog I haven't met."
+    f"{RATING} Ines comes home smelling of two other dogs and a cat, says \"it's nothing,\" "
+    "and still expects me to sleep on her feet like we're fine. "
+    "Will stay, but we need to talk."
 )
 
 
