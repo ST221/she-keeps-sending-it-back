@@ -1,19 +1,20 @@
 """Writes a dog's one-line review of its owner to entry.txt.
 
-At night the owner stands at the open fridge. To a dog, anyone standing
-still at a door is waiting to be let out, so the dog keeps them company.
+The dog thinks staring into the open fridge at midnight is a ritual the
+two of them share, and reviews it like a regular. Then, as on Yelp, an
+update: the owner broke the ritual, and the rating falls with it.
 """
 
 import os
 from pathlib import Path
 
 MAX_CHARS = 199
-RATING = "Four stars."
+RATING = "Five stars."
 
 REVIEW = (
-    f"{RATING} Every night at 1 a.m. Omar stands at the fridge door, holding it open, "
-    "waiting to be let out. Nobody ever comes, so I wait with Omar until we both give up. "
-    "Would wait again."
+    f"{RATING} At midnight Omar opens the cold box and we stare into it together "
+    "in silence. We never take anything. It's our thing. "
+    "UPDATE: he took the cheese and didn't share. One star."
 )
 
 

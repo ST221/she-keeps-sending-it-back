@@ -6,7 +6,7 @@
 
 A dog reviews the person it lives with, and has drawn its own conclusions:
 
-> Four stars. Ines says "walk" to the neighbor, "walk" on the phone, "walk" to her plants, and we go on maybe one, so either she's a liar or there's a second dog I haven't met.
+> Five stars. At midnight Omar opens the cold box and we stare into it together in silence. We never take anything. It's our thing. UPDATE: he took the cheese and didn't share. One star.
 
 ## Run
 
